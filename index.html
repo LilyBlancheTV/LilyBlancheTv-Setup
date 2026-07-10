@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma Configuration Gaming</title>
+    <style>
+        :root {
+            --bg-color: #0f0c1b;
+            --card-bg: #1a162b;
+            --accent-color: #ff007f;
+            --link-color: #00ffcc;
+            --text-color: #ffffff;
+            --text-muted: #a0a0b8;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 700px;
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 0, 127, 0.2);
+            box-sizing: border-box;
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--accent-color);
+            margin-bottom: 35px;
+            font-size: 2.2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #ffffff;
+            font-size: 1.4rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+        }
+
+        h2::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background: rgba(255, 255, 255, 0.15);
+            margin-left: 15px;
+        }
+
+        .spec-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .spec-item {
+            display: flex;
+            flex-direction: column;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .spec-item:last-child {
+            border-bottom: none;
+        }
+
+        .label {
+            font-weight: bold;
+            color: var(--accent-color);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            margin-bottom: 3px;
+        }
+
+        .value {
+            font-size: 1.05rem;
+            color: var(--text-color);
+        }
+
+        /* Style des liens cliquables */
+        a.value-link {
+            color: var(--link-color);
+            text-decoration: none;
+            transition: all 0.2s ease;
+            display: inline-block;
+        }
+
+        a.value-link:hover {
+            color: #ffffff;
+            text-shadow: 0 0 8px var(--link-color);
+            transform: translateX(3px);
+        }
+
+        .bonus {
+            color: #ffd700;
+            font-style: italic;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>My Gaming Setup</h1>
+    
+    <!-- SECTION TOUR -->
+    <h2>La Tour Gaming</h2>
+    <ul class="spec-list">
+        <li class="spec-item">
+            <span class="label">Boîtier</span>
+            <span class="value">MSI MPG SEKIRA 100R</span>
+        </li>
+        <li class="spec-item">
+            <span class="label">Carte Mère</span>
+            <span class="value">Gigabyte Z690 Gaming X DDR4 (LGA S1700)</span>
+        </li>
+        <li class="spec-item">
+            <span class="label">Processeur (CPU)</span>
+            <span class="value">Intel Core i7-13700KF (3.4GHz)</span>
+        </li>
+        <li class="spec-item">
+            <span class="label">Carte Graphique (GPU)</span>
+            <span class="value">XFX RX 6900XT SWFT 319 Core Gaming 16GB GDDR6</span>
+        </li>
+        <li class="spec-item">
+            <span class="label">Refroidissement (Watercooling)</span>
+            <span class="value">Be Quiet! Pure Loop 2 FX 240mm Watercooling</span>
+        </li>
+        <li class="spec-item">
+            <span class="label">Mémoire Vive (RAM)</span>
+            <span class="value">32GB (2x16GB) Kingston Fury Beast RGB DDR4 PC3600 C18</span>
+        </li>
+        <li class="spec-item">
+            <span class="label">Stockage Principal (SSD)</span>
+            <span class="value">1TB Kingston M.2 SNV2S NVMe PCIe 4.0</span>
+        </li>
+        <li class="spec-item">
+            <span class="label">Stockage Secondaire (SSD)</span>
+            <span class="value">2TB Samsung 980 PRO NVMe PCIe 4.0</span>
+        </li>
+        <li class="spec-item">
+            <span class="label">Alimentation</span>
+            <span class="value">Be Quiet! Pure Power 11 FM 1000W</span>
+        </li>
+        <li class="spec-item">
+            <span class="label">Bonus</span>
+            <span class="value bonus">AMD Radeon 6000 || Raise The Game Bundle</span>
+        </li>
+    </ul>
+
+    <!-- SECTION PERIPHERIQUES -->
+    <h2>Les Périphériques</h2>
+    <ul class="spec-list">
+        <li class="spec-item">
+            <span class="label">Écran Principal</span>
+            <a class="value-link" href="https://www.amazon.fr/MSI-Optix-G27CQ4-Gaming-Incurv%C3%A9/dp/B0BNGML1TQ?th=1" target="_blank">MSI G27CG4 E2 (Incurvé) ↗</a>
+        </li>
+        <li class="spec-item">
+            <span class="label">Écran Secondaire 1</span>
+            <a class="value-link" href="https://www.darty.com/nav/achat/informatique/accessoire_bureau/ecran_plat/xiaomi_migamingmonitor30n.html" target="_blank">Xiaomi MI 30 HFCW ↗</a>
+        </li>
+        <li class="spec-item">
+            <span class="label">Écran Secondaire 2</span>
+            <a class="value-link" href="https://fr.shopping.rakuten.com/offer/buy/2684546916/benq-zowie-xl-series-xl2411p-esports.html?np=true" target="_blank">BenQ ZOWIE XL LCD ↗</a>
+        </li>
+        <li class="spec-item">
+            <span class="label">Microphone</span>
+            <a class="value-link" href="https://www.amazon.fr/dp/B0CMDB6QK5?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1" target="_blank">Fifine USB/XLR ↗</a>
+        </li>
+        <li class="spec-item">
+            <span class="label">Table de Mixage</span>
+            <a class="value-link" href="https://www.amazon.fr/dp/B0CMDB29YC?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1" target="_blank">Fifine Gaming Audio Mixer ↗</a>
+        </li>
+        <li class="spec-item">
+            <span class="label">Bras de Micro</span>
+            <a class="value-link" href="https://www.amazon.fr/dp/B00DFUEZZI?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1" target="_blank">NEEWER Support de Bras ↗</a>
+        </li>
+        <li class="spec-item">
+            <span class="label">Clavier</span>
+            <a class="value-link" href="https://www.amazon.fr/dp/B0D185R5VR?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1" target="_blank">Turtle Beach Vulcan II ↗</a>
+        </li>
+        <li class="spec-item">
+            <span class="label">Souris Principale</span>
+            <a class="value-link" href="https://www.amazon.fr/DeathAdder-Essential-Souris-optique-gaming/dp/B07P984W33/ref=sr_1_1_sspa?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=GGMH4WNU7G8D&dib=eyJ2IjoiMSJ9.CAdt1vIFq3nq_hHxaV-cSwyqmYdHDtAkrjqjchG66op4cEKon3XeL0jJD5dS6ZjkB5oKjKJluynNpPBuvHls3ww3vKglib4fn4mW3v36_Zv-0jtiQ4MyZ3efaidC6VaSCIPt2t_2VAz7dA9yvMF7_N3rQXbd3PKEFlWknmK0-XMm-nibHwzU_xS_xGiNedp3y9_ot0uKcdEGKusm7QE6kBLA-JEJoOwIWiOvNNlVQnRq28FgMXfhxcSqrvUn3h-q6O0zw9nMzzWb8_R8kMAKfbT92A65IZwaYnsPU9nCUlE.k5OFAWLNDak-_yqRX_-sxAE-o5EA6TkWJA3kULYtRjA&dib_tag=se&keywords=Deathadder&qid=1780808402&s=computers&sprefix=deathadder%2Ccomputers%2C119&sr=1-1-spons&aref=oU9xFId7Kq&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1" target="_blank">Razer Deathadder Essential ↗</a>
+        </li>
+        <li class="spec-item">
+            <span class="label">Souris MMO / Secondaire</span>
+            <a class="value-link" href="https://www.amazon.fr/dp/B088B3ZM76?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1" target="_blank">Redragon M913 Impact Elite ↗</a>
+        </li>
+        <li class="spec-item">
+            <span class="label">Audio (Intra-auriculaires)</span>
+            <a class="value-link" href="https://www.amazon.fr/Final-%C3%89couteurs-immersifs-Commandes-musiques/dp/B08PJD4WWX?th=1" target="_blank">Final VR3000 ↗</a>
+        </li>
+    </ul>
+</div>
+
+</body>
+</html>
